@@ -1,0 +1,234 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main App Container */
+.app {
+  width: 500px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.2);
+  color: white;
+  animation: fadeIn 0.5s ease;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+/* Input Section */
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* Input Field */
+.input-section input {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  outline: none;
+  font-size: 16px;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  transition: 0.3s;
+}
+
+.input-section input::placeholder {
+  color: #e0e0e0;
+}
+
+.input-section input:focus {
+  background: rgba(255,255,255,0.3);
+  transform: scale(1.02);
+}
+
+/* Add Button */
+.input-section button {
+  padding: 14px 20px;
+  border: none;
+  border-radius: 12px;
+  background: #00c853;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.input-section button:hover {
+  background: #00e676;
+  transform: translateY(-2px);
+}
+
+/* Notes List */
+ul {
+  list-style: none;
+}
+
+/* Note Card */
+li {
+  background: rgba(255,255,255,0.18);
+  margin-bottom: 15px;
+  padding: 15px;
+  border-radius: 15px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  transition: 0.3s;
+  animation: slideUp 0.3s ease;
+}
+
+li:hover {
+  transform: translateY(-3px);
+  background: rgba(255,255,255,0.25);
+}
+
+/* Note Text */
+li span {
+  flex: 1;
+  font-size: 16px;
+  word-break: break-word;
+}
+
+/* Edit Input */
+li input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  margin-right: 10px;
+  font-size: 15px;
+}
+
+/* Button Group */
+.buttons {
+  display: flex;
+  gap: 8px;
+}
+
+/* Common Buttons */
+.buttons button {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* Edit Button */
+.buttons button:first-child {
+  background: #ff9800;
+}
+
+.buttons button:first-child:hover {
+  background: #ffb74d;
+  transform: scale(1.05);
+}
+
+/* Delete Button */
+.buttons button:last-child {
+  background: #f44336;
+}
+
+.buttons button:last-child:hover {
+  background: #ff6b6b;
+  transform: scale(1.05);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.4);
+  border-radius: 10px;
+}
+
+/* Empty Message */
+.empty-message {
+  text-align: center;
+  margin-top: 20px;
+  opacity: 0.8;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .app {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .input-section {
+    flex-direction: column;
+  }
+
+  .input-section button {
+    width: 100%;
+  }
+
+  li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .buttons {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
